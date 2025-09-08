@@ -15,7 +15,7 @@ import logoBlack from "../../assets/KOLLECTIVE EVENTS2-0111.png";
 const Navbar = () => {
   const [showMenu, setShowMenu] = useState(false);
   const [iconColor, setIconColor] = useState("white");
-  const [aboutDropdownOpen, setAboutDropdownOpen] = useState(false); // 🆕 Dropdown state
+  const [aboutDropdownOpen, setAboutDropdownOpen] = useState(false);
   const navigate = useNavigate();
   const location = useLocation();
 
@@ -28,12 +28,13 @@ const Navbar = () => {
     "/website",
     "/max",
     "/corporateEvents",
-    "/largeFormateEvent",
-    "/mice",
+    "/sportsEvent",
+    "/ngo",
     "/brand",
     "/lifestyle",
     "/ourvision",
     "/founder",
+    "/ourstory",
   ];
 
   useEffect(() => {
@@ -46,12 +47,13 @@ const Navbar = () => {
       "/website",
       "/max",
       "/corporateEvents",
-      "/largeFormateEvent",
-      "/mice",
+      "/sportsEvent",
+      "/ngo",
       "/brand",
       "/lifestyle",
       "/ourvision",
       "/founder",
+      "/ourstory",
     ];
 
     if (whiteBackgroundRoutes.includes(location.pathname)) {
@@ -82,8 +84,8 @@ const Navbar = () => {
       icon: <FaUser className="nav-icons" />,
       dropdown: true,
       subLinks: [
-        { name: "Our Mission", path: "/ourmission" },
-        { name: "Our Vision", path: "/ourvision" },
+        { name: "Our Story", path: "/ourstory" },
+        // { name: "Our Vision", path: "/ourvision" },
         { name: "Meet The Founder", path: "/founder" },
         { name: "Meet Our Team", path: "/team-details" },
       ],

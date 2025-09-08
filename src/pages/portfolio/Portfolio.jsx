@@ -4,6 +4,10 @@ import "aos/dist/aos.css";
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import Footer from "../../components/footer/Footer.jsx";
+import img1 from "../../assets/Sport_Event.jpg";
+import img2 from "../../assets/Cooperate.jpg";
+import img3 from "../../assets/NGO.jpg";
+import img4 from "../../assets/Lifestyle.jpg";
 
 // Portfolio Data
 const portfolio = [
@@ -12,39 +16,31 @@ const portfolio = [
     title: "Corporate Events",
     description:
       "End-to-end corporate event planning, including conferences, product launches, and team-building experiences.",
-    img: "https://woyago.com/wp-content/uploads/2021/11/corporate-event.webp",
+    img: img2,
     link: "/corporateEvents",
   },
   {
     id: 2,
-    title: "Large Format Events",
+    title: "Sports Event",
     description:
       "Massive stage setups, crowd engagement, and technical coordination for grand experiences.",
-    img: "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
-    link: "/largeFormateEvent", // Fixed typo if applicable
+    img: img1,
+    link: "/sportsEvent", // Fixed typo if applicable
   },
   {
     id: 3,
-    title: "MICE",
+    title: "NGO/Association",
     description:
       "Specialized services for Meetings, Incentives, Conferences, and Exhibitions with detailed planning.",
-    img: "https://pelatihan-bisnis.com/wp-content/uploads/2022/03/Meeting-Incentive-Convention-Exhibition.jpg",
-    link: "/mice",
-  },
-  {
-    id: 4,
-    title: "Brand Communication & Advertising",
-    description:
-      "Engaging brand activation campaigns and multimedia promotional strategies.",
-    img: "https://thestrategystory.com/wp-content/uploads/2021/04/Chanel-the-chanel-iconic-Spring-21-handbags-ad-The-Impression-002-1024x668@2x.jpeg",
-    link: "/brand",
+    img: img3,
+    link: "/ngo",
   },
   {
     id: 5,
     title: "Lifestyle Events",
     description:
       "Luxury and style-driven events including fashion shows, art expos, and exclusive parties.",
-    img: "https://lifestyle.events/wp-content/uploads/homepage.slide_.TRI_.color_.jpg",
+    img: img4,
     link: "/lifestyle",
   },
 ];
@@ -53,7 +49,7 @@ const Portfolio = () => {
   useEffect(() => {
     AOS.init({
       duration: 800,
-      once: true,
+      once: false,
       easing: "ease-in-out",
     });
   }, []);
@@ -105,7 +101,6 @@ const Portfolio = () => {
                     <img src={img} alt={`${title} Preview`} className="portfolio-img" />
                   </Link>
                   <div className="portfolio-text">
-                    <p className="portfolio-meta">Branding · May 24 2023</p>
                     <h3>{title}</h3>
                   </div>
                 </div>

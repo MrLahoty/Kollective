@@ -1,6 +1,5 @@
-import { useState, useEffect } from "react";
-import logo from "../../assets/KOLLECTIVE EVENTS2-011.png";
 import { NavLink } from "react-router-dom";
+import logo from "../../assets/KOLLECTIVE EVENTS2-011.png";
 import "./footer.css";
 import {
   FaInstagram,
@@ -12,32 +11,13 @@ import {
   FaEnvelope,
   FaMapMarkerAlt,
 } from "react-icons/fa";
-import Confetti from "react-confetti";
-import { useWindowSize } from "react-use";
 
 const Footer = () => {
-  const [showConfetti, setShowConfetti] = useState(false);
-  const { width, height } = useWindowSize();
   const emailAddress = "hi@kollectivexperiential.in";
   const phoneNumber = "+91 8135987175 | 8822438855";
 
-  useEffect(() => {
-    const handleScroll = () => {
-      const bottom =
-        Math.ceil(window.innerHeight + window.scrollY) >=
-        document.body.offsetHeight;
-      setShowConfetti(bottom);
-    };
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
-
   return (
     <footer className="footer">
-      {showConfetti && (
-        <Confetti width={width} height={height} numberOfPieces={100} />
-      )}
-
       <div className="footer-container">
         {/* Logo & Slogan */}
         <div className="footer-section">
@@ -59,12 +39,12 @@ const Footer = () => {
           <h3 className="footer-title">Contact</h3>
           <ul className="footer-contact">
             <li>
-              <a href={`tel:${phoneNumber}`} className="leftFooter-link ">
+              <a href={`tel:${phoneNumber}`} className="leftFooter-link">
                 <FaPhone /> +91 8135987175 | 8822438855
               </a>
             </li>
             <li>
-              <a href={`mailto:${emailAddress}`} className="leftFooter-link ">
+              <a href={`mailto:${emailAddress}`} className="leftFooter-link">
                 <FaEnvelope /> hi@kollectivexperiential.in
               </a>
             </li>
@@ -127,6 +107,8 @@ const Footer = () => {
             </a>
           </div>
         </div>
+
+        {/* Quick Links */}
         <div className="footer-section">
           <h3 className="footer-title">Quick Links</h3>
           <ul className="footer-links">
