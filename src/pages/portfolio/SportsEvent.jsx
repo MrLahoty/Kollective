@@ -5,36 +5,36 @@ import Footer from "../../components/footer/Footer";
 import "./largeformateevent.css";
 import { Link } from "react-router-dom";
 
-// Imporargeformateeventstyle images
-import largeformateevent1 from "../../assets/Website/Sports/BORDOLOI TROPHY/1.jpeg";
-import largeformateevent2 from "../../assets/Website/Sports/BORDOLOI TROPHY/2.jpeg";
-import largeformateevent3 from "../../assets/Website/Sports/BORDOLOI TROPHY/3.jpeg";
-import largeformateevent4 from "../../assets/Website/Sports/BORDOLOI TROPHY/4.jpeg";
-import largeformateevent5 from "../../assets/Website/Sports/BORDOLOI TROPHY/5.jpeg";
-import largeformateevent6 from "../../assets/Website/Sports/BORDOLOI TROPHY/6.jpeg";
-import largeformateevent7 from "../../assets/Website/Sports/BORDOLOI TROPHY/7.jpeg";
-import largeformateevent8 from "../../assets/Website/Sports/CLUB CRICKET CHAMPIONSHIP/1.jpg";
-import largeformateevent9 from "../../assets/Website/Sports/CLUB CRICKET CHAMPIONSHIP/2.jpeg";
-import largeformateevent10 from "../../assets/Website/Sports/CLUB CRICKET CHAMPIONSHIP/3.jpeg";
-import largeformateevent11 from "../../assets/Website/Sports/CLUB CRICKET CHAMPIONSHIP/4.jpeg";
-import largeformateevent12 from "../../assets/Website/Sports/GFPL/1.jpeg";
-import largeformateevent13 from "../../assets/Website/Sports/GFPL/2.jpeg";
-import largeformateevent14 from "../../assets/Website/Sports/GFPL/3.jpeg";
-import largeformateevent15 from "../../assets/Website/Sports/GFPL/4.jpeg";
-import largeformateevent16 from "../../assets/Website/Sports/GFPL/5.jpeg";
-import largeformateevent17 from "../../assets/Website/Sports/IPL Mayfair/1.jpeg";
-import largeformateevent18 from "../../assets/Website/Sports/IPL Mayfair/2.jpeg";
-import largeformateevent19 from "../../assets/Website/Sports/IPL Mayfair/3.jpeg";
-import largeformateevent20 from "../../assets/Website/Sports/IPL Mayfair/4.jpeg";
-import largeformateevent21 from "../../assets/Website/Sports/IPL Mayfair/5.jpeg";
-import largeformateevent22 from "../../assets/Website/Sports/IPL STADIUM/1.jpeg";
-import largeformateevent23 from "../../assets/Website/Sports/IPL STADIUM/2.jpeg";
-import largeformateevent24 from "../../assets/Website/Sports/IPL STADIUM/3.jpeg";
-import largeformateevent25 from "../../assets/Website/Sports/IPL STADIUM/4.jpeg";
-import largeformateevent26 from "../../assets/Website/Sports/IPL STADIUM/5.jpeg";
-import largeformateevent27 from "../../assets/Website/Sports/IPL STADIUM/6.jpeg";
-import largeformateevent28 from "../../assets/Website/Sports/IPL STADIUM/7.jpeg";
-import largeformateevent29 from "../../assets/Website/Sports/IPL STADIUM/8.jpeg";
+// Imporargeformateeventstyle image
+import largeformateevent1 from "../../assets/Sports/BORDOLOI TROPHY/1.jpeg";
+import largeformateevent2 from "../../assets/Sports/BORDOLOI TROPHY/2.jpeg";
+import largeformateevent3 from "../../assets/Sports/BORDOLOI TROPHY/3.jpeg";
+import largeformateevent4 from "../../assets/Sports/BORDOLOI TROPHY/4.jpeg";
+import largeformateevent5 from "../../assets/Sports/BORDOLOI TROPHY/5.jpeg";
+import largeformateevent6 from "../../assets/Sports/BORDOLOI TROPHY/6.jpeg";
+import largeformateevent7 from "../../assets/Sports/BORDOLOI TROPHY/7.jpeg";
+import largeformateevent8 from "../../assets/Sports/CLUB CRICKET CHAMPIONSHIP/1.jpg";
+import largeformateevent9 from "../../assets/Sports/CLUB CRICKET CHAMPIONSHIP/2.jpeg";
+import largeformateevent10 from "../../assets/Sports/CLUB CRICKET CHAMPIONSHIP/3.jpeg";
+import largeformateevent11 from "../../assets/Sports/CLUB CRICKET CHAMPIONSHIP/4.jpeg";
+import largeformateevent12 from "../../assets/Sports/GFPL/1.jpeg";
+import largeformateevent13 from "../../assets/Sports/GFPL/2.jpeg";
+import largeformateevent14 from "../../assets/Sports/GFPL/3.jpeg";
+import largeformateevent15 from "../../assets/Sports/GFPL/4.jpeg";
+import largeformateevent16 from "../../assets/Sports/GFPL/5.jpeg";
+import largeformateevent17 from "../../assets/Sports/IPL Mayfair/1.jpeg";
+import largeformateevent18 from "../../assets/Sports/IPL Mayfair/2.jpeg";
+import largeformateevent19 from "../../assets/Sports/IPL Mayfair/3.jpeg";
+import largeformateevent20 from "../../assets/Sports/IPL Mayfair/4.jpeg";
+import largeformateevent21 from "../../assets/Sports/IPL Mayfair/5.jpeg";
+import largeformateevent22 from "../../assets/Sports/IPL STADIUM/1.jpeg";
+import largeformateevent23 from "../../assets/Sports/IPL STADIUM/2.jpeg";
+import largeformateevent24 from "../../assets/Sports/IPL STADIUM/3.jpeg";
+import largeformateevent25 from "../../assets/Sports/IPL STADIUM/4.jpeg";
+import largeformateevent26 from "../../assets/Sports/IPL STADIUM/5.jpeg";
+import largeformateevent27 from "../../assets/Sports/IPL STADIUM/6.jpeg";
+import largeformateevent28 from "../../assets/Sports/IPL STADIUM/7.jpeg";
+import largeformateevent29 from "../../assets/Sports/IPL STADIUM/8.jpeg";
 
 const largeformateevent = [
   { img: largeformateevent1, title: "BORDOLOI TROPHY" },

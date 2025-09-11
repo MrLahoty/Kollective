@@ -6,59 +6,59 @@ import "./lifestyle.css";
 import { Link } from "react-router-dom";
 
 // Imported lifestyle images
-import lifestyle1 from "../../assets/Website/Weddings/Chirag + Surabhi/1.jpg";
-import lifestyle2 from "../../assets/Website/Weddings/Chirag + Surabhi/2.jpg";
-import lifestyle3 from "../../assets/Website/Weddings/Chirag + Surabhi/3.jpg";
-import lifestyle4 from "../../assets/Website/Weddings/Chirag + Surabhi/4.jpg";
-import lifestyle5 from "../../assets/Website/Weddings/Chirag + Surabhi/5.jpg";
-import lifestyle6 from "../../assets/Website/Weddings/Chirag + Surabhi/6.jpg";
-import lifestyle7 from "../../assets/Website/Weddings/Chirag + Surabhi/7.jpg";
-import lifestyle8 from "../../assets/Website/Weddings/Chirag + Surabhi/8.jpg";
-import lifestyle9 from "../../assets/Website/Weddings/Chirag + Surabhi/9.jpg";
-import lifestyle10 from "../../assets/Website/Weddings/Chirag + Surabhi/10.jpg";
-import lifestyle11 from "../../assets/Website/Weddings/Chirag + Surabhi/11.jpg";
-import lifestyle12 from "../../assets/Website/Weddings/Chirag + Surabhi/12.jpg";
-import lifestyle13 from "../../assets/Website/Weddings/Chirag + Surabhi/13.jpg";
-import lifestyle14 from "../../assets/Website/Weddings/Prianca + Punit (26th Nov 22)/1.jpg";
-import lifestyle15 from "../../assets/Website/Weddings/Prianca + Punit (26th Nov 22)/2.jpg";
-import lifestyle16 from "../../assets/Website/Weddings/Prianca + Punit (26th Nov 22)/3.jpg";
-import lifestyle17 from "../../assets/Website/Weddings/Prianca + Punit (26th Nov 22)/4.jpg";
-import lifestyle18 from "../../assets/Website/Weddings/Prianca + Punit (26th Nov 22)/5.jpg";
-import lifestyle19 from "../../assets/Website/Weddings/Prianca + Punit (26th Nov 22)/6.jpg";
-import lifestyle20 from "../../assets/Website/Weddings/Prianca + Punit (26th Nov 22)/7.jpg";
-import lifestyle21 from "../../assets/Website/Weddings/Prianca + Punit (26th Nov 22)/8.jpg";
-import lifestyle22 from "../../assets/Website/Weddings/Prianca + Punit (26th Nov 22)/9.jpg";
-import lifestyle23 from "../../assets/Website/Weddings/Prianca + Punit (26th Nov 22)/10.jpg";
-import lifestyle24 from "../../assets/Website/Weddings/Prianca + Punit (26th Nov 22)/11.jpg";
-import lifestyle25 from "../../assets/Website/Weddings/Prianca + Punit (26th Nov 22)/12.jpg";
-import lifestyle26 from "../../assets/Website/Weddings/Prianca + Punit (26th Nov 22)/13.jpg";
-import lifestyle27 from "../../assets/Website/Weddings/Riya + Shubham (10th May 22)/1.jpg";
-import lifestyle28 from "../../assets/Website/Weddings/Riya + Shubham (10th May 22)/2.jpg";
-import lifestyle29 from "../../assets/Website/Weddings/Riya + Shubham (10th May 22)/3.jpg";
-import lifestyle30 from "../../assets/Website/Weddings/Riya + Shubham (10th May 22)/4.jpg";
-import lifestyle31 from "../../assets/Website/Weddings/Riya + Shubham (10th May 22)/5.jpg";
-import lifestyle32 from "../../assets/Website/Weddings/Riya + Shubham (10th May 22)/6.jpg";
-import lifestyle33 from "../../assets/Website/Weddings/Riya + Shubham (10th May 22)/7.jpg";
-import lifestyle34 from "../../assets/Website/Weddings/Riya + Shubham (10th May 22)/8.jpg";
-import lifestyle35 from "../../assets/Website/Weddings/Rohit Himanshi Wedding Decor/1.jpg";
-import lifestyle36 from "../../assets/Website/Weddings/Rohit Himanshi Wedding Decor/2.jpg";
-import lifestyle37 from "../../assets/Website/Weddings/Rohit Himanshi Wedding Decor/3.jpg";
-import lifestyle38 from "../../assets/Website/Weddings/Rohit Himanshi Wedding Decor/4.jpg";
-import lifestyle39 from "../../assets/Website/Weddings/Rohit Himanshi Wedding Decor/5.jpg";
-import lifestyle40 from "../../assets/Website/Weddings/Rohit Himanshi Wedding Decor/6.jpg";
-import lifestyle41 from "../../assets/Website/Weddings/Sandeep _ Binita (18th December 2022) - Guwahati, Assam/1.jpg";
-import lifestyle42 from "../../assets/Website/Weddings/Sandeep _ Binita (18th December 2022) - Guwahati, Assam/2.jpg";
-import lifestyle43 from "../../assets/Website/Weddings/Sandeep _ Binita (18th December 2022) - Guwahati, Assam/3.jpg";
-import lifestyle44 from "../../assets/Website/Weddings/Sandeep _ Binita (18th December 2022) - Guwahati, Assam/4.jpg";
-import lifestyle45 from "../../assets/Website/Weddings/Sandeep _ Binita (18th December 2022) - Guwahati, Assam/5.jpg";
-import lifestyle46 from "../../assets/Website/Weddings/Sandeep _ Binita (18th December 2022) - Guwahati, Assam/6.jpg";
-import lifestyle47 from "../../assets/Website/Weddings/Sandeep _ Binita (18th December 2022) - Guwahati, Assam/7.jpg";
-import lifestyle48 from "../../assets/Website/Weddings/Taj Wedding/2.jpg";
-import lifestyle49 from "../../assets/Website/Weddings/Taj Wedding/3.jpg";
-import lifestyle50 from "../../assets/Website/Weddings/Taj Wedding/4.jpg";
-import lifestyle51 from "../../assets/Website/Weddings/Taj Wedding/5.jpg";
-import lifestyle52 from "../../assets/Website/Weddings/Taj Wedding/6.jpg";
-import lifestyle53 from "../../assets/Website/Weddings/Taj Wedding/7.jpg";
+import lifestyle1 from "../../assets/Weddings/Chirag + Surabhi/1.jpg";
+import lifestyle2 from "../../assets/Weddings/Chirag + Surabhi/2.jpg";
+import lifestyle3 from "../../assets/Weddings/Chirag + Surabhi/3.jpg";
+import lifestyle4 from "../../assets/Weddings/Chirag + Surabhi/4.jpg";
+import lifestyle5 from "../../assets/Weddings/Chirag + Surabhi/5.jpg";
+import lifestyle6 from "../../assets/Weddings/Chirag + Surabhi/6.jpg";
+import lifestyle7 from "../../assets/Weddings/Chirag + Surabhi/7.jpg";
+import lifestyle8 from "../../assets/Weddings/Chirag + Surabhi/8.jpg";
+import lifestyle9 from "../../assets/Weddings/Chirag + Surabhi/9.jpg";
+import lifestyle10 from "../../assets/Weddings/Chirag + Surabhi/10.jpg";
+import lifestyle11 from "../../assets/Weddings/Chirag + Surabhi/11.jpg";
+import lifestyle12 from "../../assets/Weddings/Chirag + Surabhi/12.jpg";
+import lifestyle13 from "../../assets/Weddings/Chirag + Surabhi/13.jpg";
+import lifestyle14 from "../../assets/Weddings/Prianca + Punit (26th Nov 22)/1.jpg";
+import lifestyle15 from "../../assets/Weddings/Prianca + Punit (26th Nov 22)/2.jpg";
+import lifestyle16 from "../../assets/Weddings/Prianca + Punit (26th Nov 22)/3.jpg";
+import lifestyle17 from "../../assets/Weddings/Prianca + Punit (26th Nov 22)/4.jpg";
+import lifestyle18 from "../../assets/Weddings/Prianca + Punit (26th Nov 22)/5.jpg";
+import lifestyle19 from "../../assets/Weddings/Prianca + Punit (26th Nov 22)/6.jpg";
+import lifestyle20 from "../../assets/Weddings/Prianca + Punit (26th Nov 22)/7.jpg";
+import lifestyle21 from "../../assets/Weddings/Prianca + Punit (26th Nov 22)/8.jpg";
+import lifestyle22 from "../../assets/Weddings/Prianca + Punit (26th Nov 22)/9.jpg";
+import lifestyle23 from "../../assets/Weddings/Prianca + Punit (26th Nov 22)/10.jpg";
+import lifestyle24 from "../../assets/Weddings/Prianca + Punit (26th Nov 22)/11.jpg";
+import lifestyle25 from "../../assets/Weddings/Prianca + Punit (26th Nov 22)/12.jpg";
+import lifestyle26 from "../../assets/Weddings/Prianca + Punit (26th Nov 22)/13.jpg";
+import lifestyle27 from "../../assets/Weddings/Riya + Shubham (10th May 22)/1.jpg";
+import lifestyle28 from "../../assets/Weddings/Riya + Shubham (10th May 22)/2.jpg";
+import lifestyle29 from "../../assets/Weddings/Riya + Shubham (10th May 22)/3.jpg";
+import lifestyle30 from "../../assets/Weddings/Riya + Shubham (10th May 22)/4.jpg";
+import lifestyle31 from "../../assets/Weddings/Riya + Shubham (10th May 22)/5.jpg";
+import lifestyle32 from "../../assets/Weddings/Riya + Shubham (10th May 22)/6.jpg";
+import lifestyle33 from "../../assets/Weddings/Riya + Shubham (10th May 22)/7.jpg";
+import lifestyle34 from "../../assets/Weddings/Riya + Shubham (10th May 22)/8.jpg";
+import lifestyle35 from "../../assets/Rohit Himanshi Wedding Decor/1.jpg";
+import lifestyle36 from "../../assets/Rohit Himanshi Wedding Decor/2.jpg";
+import lifestyle37 from "../../assets/Rohit Himanshi Wedding Decor/3.jpg";
+import lifestyle38 from "../../assets/Rohit Himanshi Wedding Decor/4.jpg";
+// import lifestyle39 from "../../assets/Weddings/Rohit Himanshi Wedding Decor/5.jpg";
+import lifestyle40 from "../../assets/Rohit Himanshi Wedding Decor/6.jpg";
+import lifestyle41 from "../../assets/Weddings/Sandeep _ Binita (18th December 2022) - Guwahati, Assam/1.jpg";
+import lifestyle42 from "../../assets/Weddings/Sandeep _ Binita (18th December 2022) - Guwahati, Assam/2.jpg";
+import lifestyle43 from "../../assets/Weddings/Sandeep _ Binita (18th December 2022) - Guwahati, Assam/3.jpg";
+import lifestyle44 from "../../assets/Weddings/Sandeep _ Binita (18th December 2022) - Guwahati, Assam/4.jpg";
+import lifestyle45 from "../../assets/Weddings/Sandeep _ Binita (18th December 2022) - Guwahati, Assam/5.jpg";
+import lifestyle46 from "../../assets/Weddings/Sandeep _ Binita (18th December 2022) - Guwahati, Assam/6.jpg";
+import lifestyle47 from "../../assets/Weddings/Sandeep _ Binita (18th December 2022) - Guwahati, Assam/7.jpg";
+import lifestyle48 from "../../assets/Weddings/Taj Wedding/2.jpg";
+import lifestyle49 from "../../assets/Weddings/Taj Wedding/3.jpg";
+import lifestyle50 from "../../assets/Weddings/Taj Wedding/4.jpg";
+import lifestyle51 from "../../assets/Weddings/Taj Wedding/5.jpg";
+import lifestyle52 from "../../assets/Weddings/Taj Wedding/6.jpg";
+import lifestyle53 from "../../assets/Weddings/Taj Wedding/7.jpg";
 
 const lifestyleEvents = [
   { img: lifestyle1, title: "Chirag + Surabhi" },
@@ -99,7 +99,7 @@ const lifestyleEvents = [
   { img: lifestyle36 },
   { img: lifestyle37 },
   { img: lifestyle38 },
-  { img: lifestyle39 },
+  // { img: lifestyle39 },
   { img: lifestyle40 },
   {
     img: lifestyle41,
