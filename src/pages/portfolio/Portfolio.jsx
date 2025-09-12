@@ -7,7 +7,7 @@ import Footer from "../../components/footer/Footer.jsx";
 import img1 from "../../assets/Sport_Event.jpg";
 import img2 from "../../assets/Cooperate.jpg";
 import img3 from "../../assets/NGO.jpg";
-import img4 from "../../assets/Lifestyle.jpg";
+import img4 from "../../assets/LifeStyle.jpg";
 
 // Portfolio Data
 const portfolio = [
