@@ -7,10 +7,10 @@ import { Link } from "react-router-dom";
 
 // Imporargeformateeventstyle images
 import corporateevent1 from "../../assets/Website/Corporate/Aarohan 2024 - iPro Meet/1.jpeg";
-import corporateevent2 from "../../assets/Website/Corporate/Aarohan 2024 - iPro Meet/2.JPG";
-import corporateevent3 from "../../assets/Website/Corporate/Aarohan 2024 - iPro Meet/3.JPG";
+import corporateevent2 from "../../assets/Website/Corporate/Aarohan 2024 - iPro Meet/2.jpg";
+import corporateevent3 from "../../assets/Website/Corporate/Aarohan 2024 - iPro Meet/3.jpg";
 import corporateevent4 from "../../assets/Website/Corporate/Aarohan 2024 - iPro Meet/4.jpeg";
-import corporateevent5 from "../../assets/Website/Corporate/Aarohan 2024 - iPro Meet/5.JPG";
+import corporateevent5 from "../../assets/Website/Corporate/Aarohan 2024 - iPro Meet/5.jpg";
 
 import corporateevent6 from "../../assets/Website/Corporate/ARMY CAMP CHANGSARI/1.jpeg";
 import corporateevent7 from "../../assets/Website/Corporate/ARMY CAMP CHANGSARI/2.jpeg";
@@ -25,10 +25,10 @@ import corporateevent13 from "../../assets/Website/Corporate/AUDI/3.jpg";
 import corporateevent14 from "../../assets/Website/Corporate/AUDI/4.jpg";
 import corporateevent15 from "../../assets/Website/Corporate/AUDI/5.jpg";
 
-import corporateevent16 from "../../assets/Website/Corporate/DELL Technologies/1.JPG";
-import corporateevent17 from "../../assets/Website/Corporate/DELL Technologies/2.JPG";
-import corporateevent18 from "../../assets/Website/Corporate/DELL Technologies/3.JPG";
-import corporateevent19 from "../../assets/Website/Corporate/DELL Technologies/4.JPG";
+import corporateevent16 from "../../assets/Website/Corporate/DELL Technologies/1.jpg";
+import corporateevent17 from "../../assets/Website/Corporate/DELL Technologies/2.jpg";
+import corporateevent18 from "../../assets/Website/Corporate/DELL Technologies/3.jpg";
+import corporateevent19 from "../../assets/Website/Corporate/DELL Technologies/4.jpg";
 
 import corporateevent20 from "../../assets/Website/Corporate/IPhone 16e launch/1.jpeg";
 
@@ -44,19 +44,19 @@ import corporateevent28 from "../../assets/Website/Corporate/Pulsar Mania/4.jpeg
 
 import corporateevent29 from "../../assets/Website/Corporate/RS DURGA PUJA PANDAL/1.jpg";
 
-import corporateevent30 from "../../assets/Website/Corporate/TERI Golden Jubilee - Vivanta, Guwahati - 25th November 2024/1.JPG";
-import corporateevent31 from "../../assets/Website/Corporate/TERI Golden Jubilee - Vivanta, Guwahati - 25th November 2024/2.JPG";
-import corporateevent32 from "../../assets/Website/Corporate/TERI Golden Jubilee - Vivanta, Guwahati - 25th November 2024/3.JPG";
-import corporateevent33 from "../../assets/Website/Corporate/TERI Golden Jubilee - Vivanta, Guwahati - 25th November 2024/4.JPG";
-import corporateevent34 from "../../assets/Website/Corporate/TERI Golden Jubilee - Vivanta, Guwahati - 25th November 2024/5.JPG";
-import corporateevent35 from "../../assets/Website/Corporate/TERI Golden Jubilee - Vivanta, Guwahati - 25th November 2024/6.JPG";
+import corporateevent30 from "../../assets/Website/Corporate/TERI Golden Jubilee - Vivanta, Guwahati - 25th November 2024/1.jpg";
+import corporateevent31 from "../../assets/Website/Corporate/TERI Golden Jubilee - Vivanta, Guwahati - 25th November 2024/2.jpg";
+import corporateevent32 from "../../assets/Website/Corporate/TERI Golden Jubilee - Vivanta, Guwahati - 25th November 2024/3.jpg";
+import corporateevent33 from "../../assets/Website/Corporate/TERI Golden Jubilee - Vivanta, Guwahati - 25th November 2024/4.jpg";
+import corporateevent34 from "../../assets/Website/Corporate/TERI Golden Jubilee - Vivanta, Guwahati - 25th November 2024/5.jpg";
+import corporateevent35 from "../../assets/Website/Corporate/TERI Golden Jubilee - Vivanta, Guwahati - 25th November 2024/6.jpg";
 
-import corporateevent36 from "../../assets/Website/Corporate/Toyota Training Programe/1.JPG";
-import corporateevent37 from "../../assets/Website/Corporate/Toyota Training Programe/2.JPG";
-import corporateevent38 from "../../assets/Website/Corporate/Toyota Training Programe/3.JPG";
-import corporateevent39 from "../../assets/Website/Corporate/Toyota Training Programe/4.JPG";
-import corporateevent40 from "../../assets/Website/Corporate/Toyota Training Programe/5.JPG";
-import corporateevent41 from "../../assets/Website/Corporate/Toyota Training Programe/6.JPG";
+import corporateevent36 from "../../assets/Website/Corporate/Toyota Training Programe/1.jpg";
+import corporateevent37 from "../../assets/Website/Corporate/Toyota Training Programe/2.jpg";
+import corporateevent38 from "../../assets/Website/Corporate/Toyota Training Programe/3.jpg";
+import corporateevent39 from "../../assets/Website/Corporate/Toyota Training Programe/4.jpg";
+import corporateevent40 from "../../assets/Website/Corporate/Toyota Training Programe/5.jpg";
+import corporateevent41 from "../../assets/Website/Corporate/Toyota Training Programe/6.jpg";
 
 const corporateevent = [
   { img: corporateevent1, title: "Aarohan 2024 - iPro Meet" },
